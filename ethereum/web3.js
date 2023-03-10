@@ -5,7 +5,7 @@ if (typeof window !== "undefined" && typeof window.ethereum !== "undefined") {
   web3 = new Web3(window.ethereum);
 } else {
   const provider = new Web3.providers.HttpProvider(
-    "https://rinkeby.infura.io/v3/YOUR_INFURA_PROJECT_ID"
+    "https://polygon-mumbai.g.alchemy.com/v2/4UA7f8bHykMEEFhQrzD5ywYgN3y9bxJB"
   );
   web3 = new Web3(provider);
 }
